@@ -166,6 +166,10 @@ d.ellipse([196, 838, 228, 866], fill=(250, 205, 80))
 for cx, cy in [(360, 930), (470, 945), (590, 928), (720, 948)]:
     cookie(cx, cy, 13)
 
+# Revision pass, 20 December: the crumb trail and the forgotten
+# guard cap stay in frame, because the joke needs evidence. The
+# dog is not failing at the job; the dog has switched sides and
+# is proud of the new team, which is funnier than mere clumsiness.
 os.makedirs("/output", exist_ok=True)
 img.save("/output/entry.png")
 print("wrote /output/entry.png", img.size)
