@@ -170,6 +170,10 @@ for cx, cy in [(360, 930), (470, 945), (590, 928), (720, 948)]:
 # guard cap stay in frame, because the joke needs evidence. The
 # dog is not failing at the job; the dog has switched sides and
 # is proud of the new team, which is funnier than mere clumsiness.
+# Second look, same morning: the moonlit window and the warm lamp
+# keep the kitchen readable at a glance, so the two faces carry
+# the story before any detail does. Dopey pride on the left,
+# masked delight on the right, snacks everywhere in between.
 os.makedirs("/output", exist_ok=True)
 img.save("/output/entry.png")
 print("wrote /output/entry.png", img.size)
